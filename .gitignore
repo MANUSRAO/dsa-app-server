@@ -1,0 +1,5 @@
+node_modules
+# Persisted data + nightly backups (runtime-generated).
+data/
+.env
+*.log
